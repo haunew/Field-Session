@@ -70,7 +70,7 @@ Log client visits and site checks. Review routes, stops and visit details, and s
 
 ## Download / 下载
 
-- [App Store](https://apps.apple.com/app/id6761047434)
+- App Store：[中国](https://apps.apple.com/cn/app/id6761047434) · [美国](https://apps.apple.com/us/app/id6761047434) / China · United States
 - [Google Play](https://play.google.com/store/apps/details?id=com.fieldsession.good.work)
 - Optional Android APK builds: [releases/android](./releases/android)
 
