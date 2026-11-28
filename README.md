@@ -1,5 +1,9 @@
 # Field Session / 外勤留痕
 
+Log client visits and site checks. Review routes, stops and visit details, and share a PDF field report when needed.
+
+记录客户拜访、现场巡检和外出办事。回顾路线、停留和现场记录，按需分享 PDF 外勤报告。
+
 ---
 
 ## 中文
